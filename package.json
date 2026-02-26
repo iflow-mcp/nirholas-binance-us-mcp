@@ -1,5 +1,5 @@
 {
-  "name": "@nirholas/binance-us-mcp-server",
+  "name": "@iflow-mcp/nirholas-binance-us-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for Binance.US exchange - spot trading, wallet management, and US-specific features",
   "type": "module",
@@ -11,7 +11,7 @@
     "test": "npx @modelcontextprotocol/inspector tsx src/index.ts"
   },
   "bin": {
-    "binance-us-mcp": "./build/index.js"
+    "iflow-mcp-nirholas-binance-us-mcp-server": "./build/index.js"
   },
   "files": [
     "build",
